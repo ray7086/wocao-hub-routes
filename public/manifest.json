@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "20261206014501-ec61d6cc36fd",
-  "generatedAt": "2026-12-06T01:45:01.188123246Z",
-  "expiresAt": "2026-12-09T01:45:01.188123246Z",
+  "version": "20261206133730-92e6b0354def",
+  "generatedAt": "2026-12-06T13:37:30.180158292Z",
+  "expiresAt": "2026-12-09T13:37:30.180158292Z",
   "routeFile": "routes.enc",
-  "routeSha256": "ec61d6cc36fd363632499308d139f272052c51fcf9bf7c76808569dd856a1aa7",
+  "routeSha256": "92e6b0354def2dec18ba55190e2ad40282dd0454580983d51874dffef24edd7b",
   "routeSize": 16292,
   "encryption": "xchacha20poly1305",
   "keyId": "v1"
